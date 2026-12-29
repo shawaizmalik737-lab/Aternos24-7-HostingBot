@@ -2,12 +2,12 @@
   "name": "AFK Bot",
   "bot-account": {
     "username": "YourBotUsername",
-    "password": "",
+    "password": "malik123",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "peacesmp-dfqE.aternos.me",
+    "port": 54280,
     "version": "",
     "try-creative": false
   },
